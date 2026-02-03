@@ -1,0 +1,134 @@
+{
+  "model_type": "isolation_forest",
+  "window_minutes": 5,
+  "feature_keys": [
+    "paste_rate",
+    "upload_rate",
+    "unknown_ratio",
+    "activity_burst",
+    "public_ai_paste_count",
+    "personal_cloud_upload_attempt_count",
+    "unknown_domain_count",
+    "approved_work_domain_count",
+    "risky_domain_visit_count",
+    "off_hours_flag",
+    "new_device_flag",
+    "new_geo_flag"
+  ],
+  "params": {
+    "n_estimators": 300,
+    "contamination": 0.2,
+    "random_state": 42
+  },
+  "baseline": {
+    "decision_function_percentiles": {
+      "p01": -0.13010414597638778,
+      "p05": -0.10036406879917481,
+      "p10": -0.07129830773088716,
+      "p20": 3.005950523216061e-17,
+      "p50": 0.1467712396552095,
+      "p80": 0.17611689592829854,
+      "p90": 0.18148096705288863,
+      "p95": 0.18446316317782024,
+      "p99": 0.18641025150430707
+    },
+    "feature_stats": {
+      "paste_rate": {
+        "mean": 0.19760000000000003,
+        "std": 0.4416268117803239,
+        "p50": 0.0,
+        "p90": 0.6,
+        "p95": 1.4,
+        "p99": 2.0
+      },
+      "upload_rate": {
+        "mean": 0.09680000000000001,
+        "std": 0.2420532182890912,
+        "p50": 0.0,
+        "p90": 0.4,
+        "p95": 0.8,
+        "p99": 1.0
+      },
+      "unknown_ratio": {
+        "mean": 0.28609877243789644,
+        "std": 0.2542462280349888,
+        "p50": 0.21739130434782608,
+        "p90": 0.7310256410256414,
+        "p95": 0.8066052227342548,
+        "p99": 0.9230769230769231
+      },
+      "activity_burst": {
+        "mean": 17.325,
+        "std": 8.181832008564076,
+        "p50": 16.0,
+        "p90": 29.0,
+        "p95": 35.0,
+        "p99": 45.0
+      },
+      "public_ai_paste_count": {
+        "mean": 0.988,
+        "std": 2.20813405490162,
+        "p50": 0.0,
+        "p90": 3.0,
+        "p95": 7.0,
+        "p99": 10.0
+      },
+      "personal_cloud_upload_attempt_count": {
+        "mean": 0.484,
+        "std": 1.210266087445456,
+        "p50": 0.0,
+        "p90": 2.0,
+        "p95": 4.0,
+        "p99": 5.0
+      },
+      "unknown_domain_count": {
+        "mean": 5.3455,
+        "std": 6.765288594253062,
+        "p50": 3.0,
+        "p90": 16.0,
+        "p95": 21.0,
+        "p99": 30.0
+      },
+      "approved_work_domain_count": {
+        "mean": 9.9465,
+        "std": 4.957281287148689,
+        "p50": 10.0,
+        "p90": 17.0,
+        "p95": 18.0,
+        "p99": 18.0
+      },
+      "risky_domain_visit_count": {
+        "mean": 0.561,
+        "std": 1.2912315836372896,
+        "p50": 0.0,
+        "p90": 2.0,
+        "p95": 4.0,
+        "p99": 6.0
+      },
+      "off_hours_flag": {
+        "mean": 0.1915,
+        "std": 0.3934815761722055,
+        "p50": 0.0,
+        "p90": 1.0,
+        "p95": 1.0,
+        "p99": 1.0
+      },
+      "new_device_flag": {
+        "mean": 0.078,
+        "std": 0.26817158786184486,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 1.0,
+        "p99": 1.0
+      },
+      "new_geo_flag": {
+        "mean": 0.054,
+        "std": 0.22601769942204836,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 1.0,
+        "p99": 1.0
+      }
+    }
+  }
+}
